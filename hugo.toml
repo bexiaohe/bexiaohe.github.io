@@ -84,7 +84,7 @@ weight = 2
     # LoveIt 新增 | 0.2.0 页面头部导航栏标题配置
     [params.header.title]
       # LOGO 的 URL
-      logo = "/images/logo.png"
+      logo = "/images/logo.jpg"
       # 标题名称
       name = "bexiaohe"
       # 你可以在名称 (允许 HTML 格式) 之前添加其他信息, 例如图标
@@ -388,11 +388,11 @@ weight = 2
       # Gitalk 评论系统设置
       [params.page.comment.gitalk]
         # LoveIt 新增 | 0.1.1
-        enable = false
-        owner = ""
-        repo = ""
-        clientId = ""
-        clientSecret = ""
+        enable = true
+        owner = "bexiaohe"
+        repo = "bexiaohe.github.io"
+        clientId = "{{ getenv 'HUGO_GITALK_CLIENTID' }}"
+        clientSecret = "{{ getenv 'HUGO_GITALK_CLIENTSECRET' }}"
       # Valine 评论系统设置
       [params.page.comment.valine]
         enable = false
