@@ -8,6 +8,9 @@ on:
 jobs:
   build-and-deploy:
     runs-on: ubuntu-latest
+    env:
+      HUGO_GITALK_CLIENTID: ${{ secrets.CLIENT_ID }}
+      HUGO_GITALK_CLIENTSECRET: ${{ secrets.CLIENT_SECRET }}
     permissions:
       contents: read
       pages: write
@@ -22,12 +25,6 @@ jobs:
         with:
           hugo-version: '0.157.0'
           extended: true
-       # ↓↓↓↓↓ 环境变量加在这里！！！ ↓↓↓↓↓
-      - name: Build
-        env:
-          HUGO_GITALK_CLIENTID: ${{ secrets.CLIENT_ID }}
-          HUGO_GITALK_CLIENTSECRET: ${{ secrets.CLIENT_SECRET }}
-        run: hugo --minify
       - name: Build
         run: hugo --minify
       - name: Upload artifact
