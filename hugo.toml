@@ -393,6 +393,8 @@ weight = 2
         repo = "bexiaohe.github.io"
         clientId = 'placeholder'
         clientSecret = 'placeholder'
+        #关键：只给最小权限
+        scope = "public_repo,write:issue"
       # Valine 评论系统设置
       [params.page.comment.valine]
         enable = false
