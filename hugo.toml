@@ -440,21 +440,21 @@ weight = 2
         enable = false
       # LoveIt 新增 | 0.2.5 utterances 评论系统设置
       [params.page.comment.utterances]
-        enable = true
+        enable = false
         # owner/repo
         repo = "bexiaohe/bexiaohe.github.io"
         issueTerm = "pathname"
-        label = ""
+        label = "comment"
         lightTheme = "github-light"
         darkTheme = "github-dark"
       # giscus comment 评论系统设置 (https://giscus.app/zh-CN)
       [params.page.comment.giscus]
         # 你可以参考官方文档来使用下列配置
-        enable = false
-        repo = ""
-        repoId = ""
+        enable = true
+        repo = "bexiaohe/bexiaohe.github.io"
+        repoId = "R_kgDOQTSqNQ"
         category = "Announcements"
-        categoryId = ""
+        categoryId = "DIC_kwDOQTSqNc4C6qQB"
         # 为空时自动适配当前主题 i18n 配置
         lang = ""
         mapping = "pathname"
