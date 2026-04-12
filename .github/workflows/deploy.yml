@@ -8,9 +8,6 @@ on:
 jobs:
   build-and-deploy:
     runs-on: ubuntu-latest
-    env:
-      HUGO_GITALK_CLIENTID: ${{ secrets.CLIENT_ID }}
-      HUGO_GITALK_CLIENTSECRET: ${{ secrets.CLIENT_SECRET }}
     permissions:
       contents: read
       pages: write
@@ -27,8 +24,6 @@ jobs:
           extended: true
       - name: Build
         run: |
-          HUGO_PARAMS_PAGE_COMMENT_GITALK_CLIENTID="$HUGO_GITALK_CLIENTID" \
-          HUGO_PARAMS_PAGE_COMMENT_GITALK_CLIENTSECRET="$HUGO_GITALK_CLIENTSECRET" \
           hugo --minify
       - name: Upload artifact
         uses: actions/upload-pages-artifact@v3

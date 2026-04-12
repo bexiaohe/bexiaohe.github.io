@@ -388,7 +388,7 @@ weight = 2
       # Gitalk 评论系统设置
       [params.page.comment.gitalk]
         # LoveIt 新增 | 0.1.1
-        enable = true
+        enable = false
         owner = "bexiaohe"
         repo = "bexiaohe.github.io"
         clientId = 'placeholder'
@@ -440,9 +440,9 @@ weight = 2
         enable = false
       # LoveIt 新增 | 0.2.5 utterances 评论系统设置
       [params.page.comment.utterances]
-        enable = false
+        enable = true
         # owner/repo
-        repo = ""
+        repo = "bexiaohe/bexiaohe.github.io"
         issueTerm = "pathname"
         label = ""
         lightTheme = "github-light"
