@@ -27,11 +27,9 @@ jobs:
           extended: true
       - name: Build
         run: |
-          hugo \
-            --minify \
-            -b "https://bexiaohe.github.io/" \
-            --params "page.comment.gitalk.clientId=${HUGO_GITALK_CLIENTID}" \
-            --params "page.comment.gitalk.clientSecret=${HUGO_GITALK_CLIENTSECRET}"
+          HUGO_PARAMS_PAGE_COMMENT_GITALK_CLIENTID="$HUGO_GITALK_CLIENTID" \
+          HUGO_PARAMS_PAGE_COMMENT_GITALK_CLIENTSECRET="$HUGO_GITALK_CLIENTSECRET" \
+          hugo --minify
       - name: Upload artifact
         uses: actions/upload-pages-artifact@v3
         with:
