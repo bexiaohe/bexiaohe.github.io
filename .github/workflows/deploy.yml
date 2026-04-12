@@ -26,7 +26,12 @@ jobs:
           hugo-version: '0.157.0'
           extended: true
       - name: Build
-        run: hugo --minify
+        run: |
+          hugo \
+            --minify \
+            -b "https://bexiaohe.github.io/" \
+            --params "page.comment.gitalk.clientId=${HUGO_GITALK_CLIENTID}" \
+            --params "page.comment.gitalk.clientSecret=${HUGO_GITALK_CLIENTSECRET}"
       - name: Upload artifact
         uses: actions/upload-pages-artifact@v3
         with:

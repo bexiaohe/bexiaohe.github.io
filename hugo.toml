@@ -391,8 +391,8 @@ weight = 2
         enable = true
         owner = "bexiaohe"
         repo = "bexiaohe.github.io"
-        clientId = '{{ getenv "HUGO_GITALK_CLIENTID" }}'
-        clientSecret = '{{ getenv "HUGO_GITALK_CLIENTSECRET" }}'
+        clientId = 'placeholder'
+        clientSecret = 'placeholder'
       # Valine 评论系统设置
       [params.page.comment.valine]
         enable = false
