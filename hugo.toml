@@ -54,7 +54,7 @@ weight = 2
 
 [params]
   # 网站默认主题样式 ["auto", "light", "dark"]
-  defaultTheme = "auto"
+  defaultTheme = "light"
   # 公共 git 仓库路径，仅在 enableGitInfo 设为 true 时有效
   gitRepo = "https://github.com/bexiaohe/bexiaohe.github.io"
   # LoveIt 新增 | 0.1.1 哪种哈希函数用来 SRI, 为空时表示不使用 SRI
@@ -175,11 +175,11 @@ weight = 2
     [params.home.profile]
       enable = true
       # Gravatar 邮箱，用于优先在主页显示的头像
-      gravatarEmail = "xx@xx.com"
+      gravatarEmail = ""
       # 主页显示头像的 URL
-      avatarURL = "/images/logo.jpg"
+      avatarURL = "/images/couple.png"
       # LoveIt 更改 | 0.2.7 主页显示的网站标题 (支持 HTML 格式)
-      title = "小何"
+      title = "小何-成为自己"
       # 主页显示的网站副标题 (允许 HTML 格式)
       subtitle = "专注、思考与探索。"
       # 是否为副标题显示打字机动画
