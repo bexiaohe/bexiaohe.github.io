@@ -1,6 +1,6 @@
 +++
 date = '2026-06-27T15:16:29+08:00'
-draft = fasle
+draft = false
 title = 'Prometheus基础拆解'
 tags = ['prometheus']
 categories =  ['中间件']
