@@ -2,7 +2,7 @@
 date = '2026-06-28T15:16:29+08:00'
 draft = false
 title = 'higress网关组件级拆解'
-tags = ['higress'，'网关']
+tags = ['higress','网关']
 categories =  ['中间件']
 +++
 
